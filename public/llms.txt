@@ -1,0 +1,25 @@
+# YogaLoft — Студія йоги та турботи про тіло
+
+> Камерна студія йоги у Фіцрої (вул. Ґертруд, 41, Фіцрой VIC 3065) та спокійні онлайн-заняття з дому (оновлено: 2026-12-26). Групи до 8 учасників, 6 напрямів практики, 7 занять щотижня, зали без дзеркал.
+
+## Основні сторінки
+- [Головна](https://yogaloft.studio/): огляд студії, підходу, викладачів, тарифів і FAQ.
+- [Про нас](https://yogaloft.studio/about): історія засновниці Наомі Гарт, принципи та команда.
+- [Заняття і розклад](https://yogaloft.studio/classes): фільтри за рівнем, стилем і форматом, тижневий розклад.
+- [Тарифи у Markdown](https://yogaloft.studio/pricing.md): структуровані ціни в AUD для AI-агентів.
+- [Журнал](https://yogaloft.studio/journal): статті про дихання, інь-йогу та практику без дзеркал.
+- [Контакти](https://yogaloft.studio/contact): запис на перше заняття та графік роботи.
+
+## Напрями практики
+- [Віньяса флоу](https://yogaloft.studio/classes/vinyasa-flow)
+- [М’яка хатха](https://yogaloft.studio/classes/gentle-hatha)
+- [Глибока інь-йога](https://yogaloft.studio/classes/deep-yin)
+- [Відновлення та спокій](https://yogaloft.studio/classes/restore-and-rest)
+- [Пренатальна йога](https://yogaloft.studio/classes/prenatal-yoga)
+- [Тиша та дихання](https://yogaloft.studio/classes/stillness-and-breath)
+
+## Контакти і графік
+- Адреса: вул. Ґертруд, 41, Фіцрой VIC 3065
+- Телефон: (03) 9417 0432
+- Email: hello@yogaloft.studio
+- Графік: Пн–Пт 6:00–21:00, Сб–Нд 7:00–17:00
